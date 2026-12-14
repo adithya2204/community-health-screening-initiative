@@ -1,6 +1,6 @@
 # Community Health Screening Initiative
 
-This repository documents a Student Social Responsibility (SSR) initiative conducted by students of Amrita Vishwa Vidyapeetham.  
+This repository documents a Student Social Responsibility (SSR) initiative (project SSR-24-134) conducted by students of Amrita Vishwa Vidyapeetham, Amritapuri.  
 On **25 October 2024**, the team organised a community health camp at **Shalem Bhavan**, a psycho-rehabilitation center in Varenickal, Kerala, providing bone density screening, blood tests, and immediate medical support for residents.
 
 ---
@@ -52,7 +52,13 @@ The initiative demonstrated how student-led interventions can deliver meaningful
 
 ## Repository Contents
 
-This README is the public record of the initiative. The full project report is not published here because it contains participants' personal details and photographs; residents of a psycho-rehabilitation centre are a vulnerable group, and their privacy comes first.
+| File | Description |
+|------|-------------|
+| [`docs/project-report.pdf`](docs/project-report.pdf) | Full project report: problem statement, objectives, activities on the day, challenges, individual roles, and summary charts |
+| [`docs/presentation.pdf`](docs/presentation.pdf) | Presentation slides summarising the project |
+| [`docs/poster.pdf`](docs/poster.pdf) | Project poster (A3) |
+
+Individual participant records (names, ages and bone density scores) are left out of the public report to protect the residents' privacy. Only summary figures are included.
 
 ---
 
@@ -74,7 +80,9 @@ Special thanks to:
 
 - Mr. Krishnanunni M V (Mentor)  
 - Corporate & Industry Relations Department, Amrita Vishwa Vidyapeetham  
+- Dr. Ramesh Kumar and Medinova Homeo Clinic, for medical support  
 - Micro Lab professionals  
+- Fr. Shiji Rajan, for allowing the camp to be held at Shalem Bhavan  
 - Staff and residents of Shalem Bhavan  
 
 Their support was essential to the successful execution of this initiative.
